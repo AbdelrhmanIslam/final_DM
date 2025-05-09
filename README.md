@@ -1,3 +1,4 @@
+
 # 🛒 Supermarket Data Mining Project
 
 ## 📌 Overview
@@ -129,3 +130,62 @@ supermarket-data-mining/
 │
 ├── README.md                           # Project documentation (this file)
 └── requirements.txt                    # List of Python dependencies
+```
+
+---
+
+## 📌 How to Run the Project
+
+1. **Clone the repository:**
+
+```bash
+git clone https://github.com/your-username/supermarket-data-mining.git
+cd supermarket-data-mining
+```
+
+2. **Install required libraries:**
+
+```bash
+pip install -r requirements.txt
+```
+
+3. **Launch Jupyter Notebook:**
+
+```bash
+jupyter notebook notebooks/clustering_analysis.ipynb
+```
+
+---
+
+## 📄 requirements.txt
+
+```txt
+pandas
+scikit-learn
+scipy
+matplotlib
+seaborn
+```
+
+---
+
+## ✅ Conclusion
+
+This project demonstrates how **unsupervised learning** techniques like **K-Medoids** and **Hierarchical Clustering** can be used effectively in the **retail sector**. By using silhouette scores and proper visualization, we were able to:
+
+- Evaluate the quality of clusters.
+- Segment the dataset into meaningful groups.
+- Extract useful insights that can help in decision-making.
+
+---
+
+## 📬 Contact
+
+**👤 Name:** Abdelrhman Islam  
+**🆔 ID:** 2305152  
+**📧 Email:** your-email@example.com  
+**🔗 GitHub:** [your-username](https://github.com/your-username)
+
+---
+
+> ✨ *"Data is the new oil, but it’s useless without refining – that’s where data mining comes in."* ✨
